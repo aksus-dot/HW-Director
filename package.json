@@ -1,8 +1,8 @@
 {
-  "name": "hw-director",
-  "version": "1.0.0",
+  "name": "hw-director-plus",
+  "version": "2.0.0",
   "private": true,
-  "description": "HW Director: Direct Homework & Essay Generator powered by Gemini 3.8 Flash",
+  "description": "HW Director Plus: Direct Homework & Study Studio powered by Gemini",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
